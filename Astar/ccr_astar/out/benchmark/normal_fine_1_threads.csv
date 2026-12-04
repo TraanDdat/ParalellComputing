@@ -1,0 +1,2 @@
+Run,ExecutionTimeMs,Speedup,Efficiency,Distance,TravelTime,ExpandedNodes,Found,ValidPath,QualityMatch
+1,695453,0.021884,0.021884,12330.6,973.084,9639602,PASS,PASS,PASS
